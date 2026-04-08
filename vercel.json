@@ -1,5 +1,11 @@
 {
-  "buildCommand": "echo 'No build needed'",
-  "outputDirectory": "love_for_your_lover",
-  "public": true
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "public": true,
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "/love_for_your_lover/index.html"
+    }
+  ]
 }
