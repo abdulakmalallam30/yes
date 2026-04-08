@@ -1,11 +1,5 @@
 {
   "buildCommand": "",
   "outputDirectory": ".",
-  "public": true,
-  "rewrites": [
-    {
-      "source": "/:path*",
-      "destination": "/love_for_your_lover/index.html"
-    }
-  ]
+  "public": true
 }
